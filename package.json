@@ -1,0 +1,20 @@
+{
+  "name": "contact-app",
+  "version": "1.0.0",
+  "description": "Simple program contact app",
+  "keywords": [
+    "contact-app"
+  ],
+  "license": "ISC",
+  "author": "MiloDev77",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node app"
+  },
+  "dependencies": {
+    "validator": "^13.15.35",
+    "yargs": "^16.2.0"
+  }
+}
